@@ -129,3 +129,16 @@ ol {
   grid-template-columns: minmax(13rem, 1fr) minmax(0, 1.8fr);
   grid-template-rows: auto 1fr auto;
 }
+
+.site-header {
+  grid-area: header;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 5rem;
+  padding: 1rem clamp(1rem, 3vw, 2rem) 1rem 0;
+}
+
+.site-header img {
+  width: min(100%, 10rem);
+}
