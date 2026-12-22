@@ -278,3 +278,84 @@ main {
 .home-main {
   width: 100%;
 }
+/* WEEK SPECIALS */
+
+.section {
+  display: grid;
+  gap: 2rem;
+
+  .section__heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.menu-card,
+.review-card {
+  overflow: hidden;
+  border-radius: 0.625rem;
+  background: #ffffff;
+  box-shadow: 0 0.5rem 1.5rem rgb(51 51 51 / 10%);
+}
+
+.menu-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-card > img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0.625rem 0.625rem 0 0;
+}
+
+.menu-card__body {
+  display: grid;
+  flex: 1;
+  gap: 1rem;
+  padding: 1.25rem;
+}
+
+.menu-card__title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.menu-card__title span {
+  flex: 0 0 auto;
+  color: var(--secondary-peach);
+  font-weight: 700;
+}
+
+.menu-card__title h3 {
+  font-family: "Karla", sans-serif;
+}
+
+.menu-card p,
+.review-card p,
+.story p {
+  font-size: 1rem;
+}
+
+.menu-card a {
+  align-self: end;
+  color: var(--primary-green);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.menu-card a:hover,
+.menu-card a:focus-visible {
+  color: var(--secondary-peach);
+}
