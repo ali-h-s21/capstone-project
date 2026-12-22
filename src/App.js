@@ -5,6 +5,7 @@ import Nav from "./components/Nav";
 import { BrowserRouter } from "react-router-dom";
 import WeekSpecials from "./components/WeekSpecials";
 import Testimonials from "./components/Testimonials";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
         <WeekSpecials />
         <Testimonials />
       </main>
+      <Footer />
     </BrowserRouter>
   );
 }
