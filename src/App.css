@@ -283,13 +283,12 @@ main {
 .section {
   display: grid;
   gap: 2rem;
-
-  .section__heading {
-    display: flex;
-    align-items: end;
-    justify-content: space-between;
-    gap: 1.5rem;
-  }
+}
+.section__heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1.5rem;
 }
 
 .card-grid {
@@ -358,4 +357,81 @@ main {
 .menu-card a:hover,
 .menu-card a:focus-visible {
   color: var(--secondary-peach);
+}
+
+/*--------- Testimonials---------- */
+.testimonials {
+  display: grid;
+  gap: 2rem;
+  margin-inline: calc(var(--page-padding) * -1);
+  padding: var(--section-space) var(--page-padding);
+  background: var(--light-gray);
+}
+
+/* Section Heading */
+
+.section__heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.section__heading--centered {
+  justify-content: center;
+  text-align: center;
+}
+
+/* Testimonials Grid */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+/* Review Cards */
+
+.review-card {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  border-radius: 0.625rem;
+  background: #fff;
+  box-shadow: 0 0.5rem 1.5rem rgb(51 51 51 / 10%);
+}
+
+.review-card p {
+  font-size: 1rem;
+}
+
+/* Customer Rating */
+
+.review-card__stars {
+  color: var(--primary-yellow);
+  letter-spacing: 0.15em;
+}
+
+/* Customer Image */
+
+.review-card__image {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Customer Information */
+
+.review-card strong {
+  color: var(--primary-green);
+  font-family: "Karla", sans-serif;
+  font-size: 1rem;
+}
+
+.review-card span {
+  margin-top: -0.75rem;
+  color: var(--dark-text);
+  font-size: 0.875rem;
 }
