@@ -1,7 +1,7 @@
 import "./App.css";
 
 function App() {
-  return <div>Homa Page </div>;
+  return <>Homa Page </>;
 }
 
 export default App;
